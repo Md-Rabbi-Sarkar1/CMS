@@ -36,6 +36,8 @@ RUN pnpm --filter @construction-ops/shared --filter @construction-ops/validation
 # container hostname). Server-side fetches use API_INTERNAL_URL instead.
 ARG NEXT_PUBLIC_API_URL="http://localhost:4000/api/v1"
 ENV NEXT_PUBLIC_API_URL=${NEXT_PUBLIC_API_URL}
+ARG API_ORIGIN="http://localhost:4000"
+ENV API_ORIGIN=${API_ORIGIN}
 ARG NEXT_PUBLIC_ENABLE_DEMO_LOGIN="false"
 ENV NEXT_PUBLIC_ENABLE_DEMO_LOGIN=${NEXT_PUBLIC_ENABLE_DEMO_LOGIN}
 RUN pnpm --filter @construction-ops/web build
