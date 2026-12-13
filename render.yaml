@@ -14,9 +14,7 @@ services:
       - key: PORT
         value: "4000"
       - key: DATABASE_URL
-        fromDatabase:
-          name: construction-ops-db
-          property: connectionString
+        sync: false
       # CORS origin: the public web origin, e.g. https://construction-ops-web.onrender.com
       - key: WEB_URL
         sync: false
@@ -44,9 +42,3 @@ services:
         value: https://construction-ops-api.onrender.com/api/v1
       - key: NEXT_PUBLIC_ENABLE_DEMO_LOGIN
         value: "true"
-
-databases:
-  - name: construction-ops-db
-    plan: free
-    databaseName: construction_ops
-    user: construction_ops

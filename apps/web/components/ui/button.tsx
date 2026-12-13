@@ -4,10 +4,10 @@ type Variant = "primary" | "secondary" | "danger" | "ghost";
 type Size = "sm" | "md";
 
 const variantClasses: Record<Variant, string> = {
-  primary: "bg-blue-600 text-white hover:bg-blue-700 focus-visible:ring-blue-600",
-  secondary: "bg-white text-slate-700 border border-slate-300 hover:bg-slate-50 focus-visible:ring-slate-400",
-  danger: "bg-red-600 text-white hover:bg-red-700 focus-visible:ring-red-600",
-  ghost: "bg-transparent text-slate-600 hover:bg-slate-100 focus-visible:ring-slate-400",
+  primary: "bg-[#e85d04] text-white hover:bg-[#cf5000] focus-visible:ring-[#e85d04]",
+  secondary: "bg-white text-[#34352f] border border-[#d1d0c8] hover:border-[#aaa99f] hover:bg-[#fafaf7] focus-visible:ring-[#aaa99f]",
+  danger: "bg-[#b42318] text-white hover:bg-[#912018] focus-visible:ring-[#b42318]",
+  ghost: "bg-transparent text-[#5d5e56] hover:bg-[#ebeae4] focus-visible:ring-[#aaa99f]",
 };
 
 const sizeClasses: Record<Size, string> = {

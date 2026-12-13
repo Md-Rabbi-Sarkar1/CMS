@@ -2,6 +2,53 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --ink: #171816;
+  --paper: #f4f3ef;
+  --line: #dddcd6;
+  --orange: #e85d04;
+  --green: #4d7c5a;
+}
+
+html {
+  background: var(--paper);
+}
+
 body {
-  @apply bg-slate-50 text-slate-900 antialiased;
+  @apply antialiased;
+  margin: 0;
+  color: var(--ink);
+  background:
+    linear-gradient(rgba(23, 24, 22, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(23, 24, 22, 0.025) 1px, transparent 1px),
+    var(--paper);
+  background-size: 24px 24px;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+}
+
+::selection {
+  background: #f3b486;
+  color: #171816;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+@keyframes arrive {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-arrive {
+  animation: arrive 420ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-arrive {
+    animation: none;
+  }
 }
